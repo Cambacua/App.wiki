@@ -1,1 +1,1 @@
-<img width="2442" height="892" alt="DS_DiagramaPlantUML" src="https://github.com/user-attachments/assets/8b7abe23-a02d-4f96-9f56-3a146889ee43" />
+<img width="2334" height="892" alt="DS_DiagramaPlantUML" src="https://github.com/user-attachments/assets/ab4ad634-51c1-4040-a38c-20dec675721d" />
