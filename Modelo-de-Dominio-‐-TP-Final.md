@@ -56,3 +56,5 @@ CalificacionService (Service)
 Gestiona la creación, edición y eliminación de calificaciones asociadas a destinos y usuarios.
 
 Estas clases son servicios dado que contienen comportamientos que no encajan naturalmente en un unico agregao, pudiendo involucrar a varios o interactuar con servicios externos.
+
+Relacion entre clases: El sistema modela a los usuarios, que pueden tener un rol y configurar sus preferencias de notificación. Cada usuario puede seguir distintos destinos turísticos mediante su lista de seguimiento, calificarlos con puntajes, y recibir notificaciones cuando hay cambios relevantes o eventos asociados a esos destinos. Los repositorios se encargan de la persistencia de usuarios, destinos y notificaciones, mientras que los servicios de dominio gestionan la lógica de negocio, como generar notificaciones, administrar calificaciones, sincronizar datos de destinos y realizar búsquedas.
